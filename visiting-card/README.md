@@ -26,7 +26,7 @@ This directory contains the complete commercial print suite, high-resolution PNG
 - **Finished Card Size (Trim Size):** `3.50 in × 2.00 in` (88.9 mm × 50.8 mm)
 - **Bleed Size:** `3.75 in × 2.25 in` (95.25 mm × 57.15 mm) with 0.125 in (3.175 mm) margin
 - **Recommended Paper Stock:** 350 GSM or 400 GSM Matte Velvet / Silk Touch Art Card
-- **Recommended Finish:** Soft-Touch Velvet Matte Lamination + Metallic Gold Foil Stamping on typography &amp; monogram
+- **Recommended Finish:** Soft-Touch Velvet Matte Lamination + Metallic Spot UV Stamping on typography &amp; monogram
 - **Compliance:** 100% compliant with the Chartered Accountants Act, 1949 and ICAI Code of Ethics
 
 ---

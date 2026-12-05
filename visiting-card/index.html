@@ -37,7 +37,7 @@
       --panel-border: rgba(255, 255, 255, 0.12);
       --text-main: #f8fafc;
       --text-muted: #94a3b8;
-      --accent-gold: #d4af37;
+      --accent-gold: #10b981;
       --accent-gold-light: #f6e05e;
       --accent-emerald: #10b981;
     }
@@ -67,13 +67,13 @@
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      background: rgba(212, 175, 55, 0.15);
-      border: 1px solid rgba(212, 175, 55, 0.35);
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.35);
       padding: 0.35rem 0.85rem;
       border-radius: 9999px;
       font-size: 0.75rem;
       font-weight: 700;
-      color: #facc15;
+      color: #34d399;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       margin-bottom: 0.75rem;
@@ -158,10 +158,10 @@
     }
 
     .btn-option.gold-active.active {
-      background: linear-gradient(135deg, #d4af37, #b8860b);
+      background: linear-gradient(135deg, #10b981, #047857);
       color: #000000;
       font-weight: 700;
-      box-shadow: 0 2px 8px rgba(212, 175, 55, 0.4);
+      box-shadow: 0 2px 8px rgba(16, 185, 129, 0.4);
     }
 
     .btn-action {
@@ -220,7 +220,7 @@
     }
 
     .spec-item strong {
-      color: #facc15;
+      color: #34d399;
     }
 
     /* ==========================================================================
@@ -259,7 +259,7 @@
       padding: 2px 8px;
       border-radius: 6px;
       font-size: 0.7rem;
-      color: #facc15;
+      color: #34d399;
     }
 
     /* The actual Card Element */
@@ -279,7 +279,7 @@
 
     .business-card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 35px 60px -15px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(212, 175, 55, 0.4);
+      box-shadow: 0 35px 60px -15px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(16, 185, 129, 0.4);
     }
 
     /* Bleed & Crop Marks Overlay (Toggleable) */
@@ -308,17 +308,17 @@
        3. THEME A: ROYAL EXECUTIVE (Midnight Navy & Champagne Gold) [DEFAULT]
        ========================================================================== */
     .theme-navy {
-      --c-bg: #071120;
+      --c-bg: #0b1528;
       --c-bg-subtle: #0d1b2e;
       --c-card-surface: #0a1727;
-      --c-gold: #d4af37;
-      --c-gold-gradient: linear-gradient(135deg, #f5d77f 0%, #d4af37 50%, #aa8214 100%);
+      --c-gold: #10b981;
+      --c-gold-gradient: linear-gradient(135deg, #6ee7b7 0%, #10b981 50%, #047857 100%);
       --c-text-primary: #ffffff;
       --c-text-secondary: #cbd5e1;
       --c-text-muted: #8494a8;
-      --c-border-gold: rgba(212, 175, 55, 0.35);
+      --c-border-gold: rgba(16, 185, 129, 0.35);
       --c-border-divider: rgba(255, 255, 255, 0.08);
-      --c-accent-line: #d4af37;
+      --c-accent-line: #10b981;
     }
 
     /* ==========================================================================
@@ -328,14 +328,14 @@
       --c-bg: #ffffff;
       --c-bg-subtle: #f8fafc;
       --c-card-surface: #ffffff;
-      --c-gold: #003062;
-      --c-gold-gradient: linear-gradient(180deg, #003062 0%, #08a6ac 70%, #d4af37 100%);
+      --c-gold: #0b1528;
+      --c-gold-gradient: linear-gradient(180deg, #0b1528 0%, #08a6ac 70%, #10b981 100%);
       --c-text-primary: #0f172a;
       --c-text-secondary: #1e293b;
       --c-text-muted: #64748b;
       --c-border-gold: #cbd5e1;
       --c-border-divider: #e2e8f0;
-      --c-accent-line: #003062;
+      --c-accent-line: #0b1528;
     }
 
     /* ==========================================================================
@@ -377,7 +377,7 @@
       right: 0;
       width: 1.4in;
       height: 100%;
-      background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.08), transparent 70%);
+      background: radial-gradient(circle at top right, rgba(16, 185, 129, 0.08), transparent 70%);
       pointer-events: none;
     }
 
@@ -445,7 +445,7 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--c-gold);
-      background: rgba(212, 175, 55, 0.1);
+      background: rgba(16, 185, 129, 0.1);
       padding: 0.025in 0.07in;
       border-radius: 999px;
       border: 1px solid var(--c-border-gold);
@@ -593,7 +593,7 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: radial-gradient(circle at center, rgba(212, 175, 55, 0.07) 0%, transparent 75%);
+      background: radial-gradient(circle at center, rgba(16, 185, 129, 0.07) 0%, transparent 75%);
       pointer-events: none;
     }
 
@@ -612,7 +612,7 @@
       letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--c-gold);
-      background: rgba(212, 175, 55, 0.1);
+      background: rgba(16, 185, 129, 0.1);
       padding: 0.025in 0.07in;
       border-radius: 999px;
       border: 1px solid var(--c-border-gold);
@@ -666,7 +666,7 @@
       width: 0.095in;
       height: 0.095in;
       border-radius: 2px;
-      background: rgba(212, 175, 55, 0.15);
+      background: rgba(16, 185, 129, 0.15);
       border: 0.5px solid var(--c-border-gold);
     }
 
@@ -837,7 +837,7 @@
       <span class="control-label">Luxury Theme:</span>
       <div class="btn-toggle-group">
         <button class="btn-option gold-active active" onclick="setTheme('theme-navy', this)">
-          👑 Royal Navy &amp; Gold
+          👑 Navy &amp; Emerald
         </button>
         <button class="btn-option" onclick="setTheme('theme-emerald', this)">
           ☀️ Executive White &amp; Navy
@@ -893,7 +893,7 @@
     <div class="specs-list">
       <div class="spec-item">Trim Size: <strong>3.50" × 2.00"</strong> (88.9 × 50.8 mm)</div>
       <div class="spec-item">With Bleed: <strong>3.75" × 2.25"</strong> (3mm bleed)</div>
-      <div class="spec-item">Recommended Paper: <strong>350–400 GSM Matte Velvet / Gold Foil Stamped</strong></div>
+      <div class="spec-item">Recommended Paper: <strong>350–400 GSM Matte Velvet / Spot UV Stamped</strong></div>
       <div class="spec-item">Regulatory: <strong>100% ICAI Ethics Code Compliant</strong></div>
     </div>
     <div>
@@ -973,7 +973,7 @@
               <span class="contact-icon">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
               </span>
-              <span>24/7 Fastrack CA Desk</span>
+              <span>GST • ITR • Company Registration</span>
             </div>
 
             <!-- Office Address (Full Row) -->
@@ -1073,7 +1073,7 @@
         <!-- Back Footer: Philosophy & Clean URL -->
         <div class="back-footer">
           <div class="back-tagline">
-            "Strategic Finance • Flawless Compliance • Pan-India Assurance"
+            "Company Registration • GST • Income Tax • Audit"
           </div>
           <div class="back-url">
             registerbiztax.com
