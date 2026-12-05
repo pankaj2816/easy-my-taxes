@@ -1,6 +1,6 @@
-# Executive Visiting Card Suite &mdash; CA Pradeep Kumar Agrawal (FCA)
+# Executive Visiting Card Suite &mdash; CA Pradeep Kumar Agrawal
 
-This directory contains the complete commercial print suite, high-resolution PNG exports, interactive studio, and digital vCard contact files for **CA Pradeep Kumar Agrawal (FCA)**.
+This directory contains the complete commercial print suite, high-resolution PNG exports, interactive studio, and digital vCard contact files for **CA Pradeep Kumar Agrawal**.
 
 ---
 

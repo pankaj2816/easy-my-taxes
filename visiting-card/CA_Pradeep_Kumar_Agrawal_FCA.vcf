@@ -1,12 +1,12 @@
 BEGIN:VCARD
 VERSION:3.0
-N:Agrawal;Pradeep;Kumar;CA;FCA
-FN:CA Pradeep Kumar Agrawal (FCA)
+N:Agrawal;Pradeep;Kumar;CA;
+FN:CA Pradeep Kumar Agrawal
 ORG:RegisterBizTax
 TITLE:Senior Managing Partner & Chief Tax Strategist
 TEL;TYPE=CELL,VOICE,WHATSAPP:+919891495092
 EMAIL;TYPE=WORK:registerbiztax@gmail.com
 URL:https://registerbiztax.com
-ADR;TYPE=WORK:;;509, Ocus Quantum, Sector 51;Gurugram;Haryana;122002;India
-NOTE:Fellow Chartered Accountant (ICAI) - Direct Tax Litigation, Corporate Restructuring & Audits
+ADR;TYPE=WORK:;;509, Ocus Quantum, Sector 51;Gurugram;Haryana;122003;India
+NOTE:Chartered Accountant (ICAI) - Direct Tax Litigation, Corporate Restructuring & Audits
 END:VCARD
