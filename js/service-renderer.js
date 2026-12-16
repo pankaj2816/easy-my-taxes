@@ -272,7 +272,7 @@ function switchCategory(catKey) {
   if (searchInput) searchInput.value = '';
 
   // Update browser URL without reloading to clean path
-  const newUrl = catKey === 'all' ? '/service' : `/service/${catKey}`;
+  const newUrl = catKey === 'all' ? '/service' : `/service/${catKey}/`;
   window.history.pushState({ category: catKey }, '', newUrl);
 
   renderCategoryHub(catKey);
@@ -447,7 +447,7 @@ function renderServiceCardHtml(s) {
         </ul>
       </div>
       <div class="cat-card-footer">
-        <a href="service/${s.id}" class="btn-cat-details" onclick="navigateToService(event, '${s.id}')">
+        <a href="service/${s.id}/" class="btn-cat-details" onclick="navigateToService(event, '${s.id}')">
           Explore &amp; Apply &rarr;
         </a>
         <a href="https://wa.me/919891495092?text=${waMsg}" target="_blank" class="btn-cat-wa" title="WhatsApp Inquiry" aria-label="WhatsApp Inquiry">
@@ -693,7 +693,7 @@ function handleCatSearch(val) {
  */
 function navigateToService(e, serviceId) {
   if (e && e.preventDefault) e.preventDefault();
-  const newUrl = `/service/${serviceId}`;
+  const newUrl = `/service/${serviceId}/`;
   window.history.pushState({ serviceId: serviceId }, '', newUrl);
   renderSingleServicePage(serviceId);
   window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -736,7 +736,7 @@ function renderSingleServicePage(serviceId) {
   // 2. Breadcrumbs with link to Category Hub
   const crumbCategory = document.getElementById('crumbCategory');
   if (crumbCategory) {
-    crumbCategory.innerHTML = `<a href="service/${data.category}" onclick="event.preventDefault(); switchCategory('${data.category}');" class="breadcrumb-link">${data.categoryLabel}</a>`;
+    crumbCategory.innerHTML = `<a href="service/${data.category}/" onclick="event.preventDefault(); switchCategory('${data.category}');" class="breadcrumb-link">${data.categoryLabel}</a>`;
   }
   const crumbTitle = document.getElementById('crumbTitle');
   if (crumbTitle) crumbTitle.textContent = data.title;
@@ -987,7 +987,7 @@ function renderSiblingServices(currentService) {
           <p class="cat-card-tagline" style="font-size: 0.84rem;">${s.tagline}</p>
         </div>
         <div class="cat-card-footer">
-          <a href="service/${s.id}" class="btn-cat-details" onclick="navigateToService(event, '${s.id}')">
+          <a href="service/${s.id}/" class="btn-cat-details" onclick="navigateToService(event, '${s.id}')">
             View Details &rarr;
           </a>
           <a href="https://wa.me/919891495092?text=${waMsg}" target="_blank" class="btn-cat-wa" title="WhatsApp Inquiry" aria-label="WhatsApp Inquiry">
